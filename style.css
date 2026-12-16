@@ -570,4 +570,17 @@ footer {
         scroll-behavior: auto !important;
     }
 }
+@media screen and (max-width: 480px) {
+    .search-section {
+        width: 100%;
+        align-items: stretch;
+    }
+
+    #cityInput,
+    #searchBtn {
+        width: 100%;
+        max-width: 100%;
+        display: block;
+    }
+}
 ```
